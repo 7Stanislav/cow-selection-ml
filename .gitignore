@@ -1,0 +1,12 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# LinkedIn images or other media
+linkedin.png
+*.jpg
+*.jpeg
+*.png
+
+# OS/system files
+.DS_Store
+Thumbs.db
